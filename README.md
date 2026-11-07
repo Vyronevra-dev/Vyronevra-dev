@@ -5,7 +5,7 @@
 <h2>Tech Stack</h2>
 
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,git,github,vscode" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,git,github,vscode" />
 </p>
 
 🔭 I’m currently learning how to build projects using HTML, CSS and JavaScript.
