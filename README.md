@@ -10,7 +10,11 @@
 
 🔭 I’m currently learning how to build projects using HTML, CSS and JavaScript.
 
-📚 Currently completing the **JavaScript Algorithms & Data Structures** certification on freeCodeCamp.
+📚 Completed **Responsive Web Design Certification** on freeCodeCamp.
+
+📚 Completed **JavaScript Algorithms & Data Structures Certification** on freeCodeCamp.
+
+📚 Currently completing **Front-End Development Libraries Certification** on freeCodeCamp.
 
 📍 Based in Nairobi, Kenya.
 
