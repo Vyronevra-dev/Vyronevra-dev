@@ -43,7 +43,9 @@
 
 <h2>My Certifications 🎓</h2>
 
-[![Responsive Web Design](https://i.ibb.co/xKdktFHj/free-Code-Camp-Responsive-Web-Certificate.png)](https://www.freecodecamp.org/certification/vyron-evra2007/responsive-web-design)
+[![Responsive Web Design](RESPONSIVE_WEB_DESIGN_CETTIFICATE.png)](https://www.freecodecamp.org/certification/vyron-evra2007/responsive-web-design)
+
+[![JavaScript](JAVASCRIPT_CERTIFICATION.png)](https://www.freecodecamp.org/certification/vyron-evra2007/javascript-v9)
 
 <br>
 
