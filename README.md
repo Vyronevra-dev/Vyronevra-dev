@@ -24,5 +24,3 @@
 </picture>
 
 <a href="https://github.com/vyronevra-dev">GitHub</a> · <a href="https://vyronevra.vercel.app">Website</a> · <a href="https://x.com/vyronEvra">X</a>
-
-<sub>Code Pet · fed by my real contributions · made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=vyronevra-dev">GitSkins</a></sub>
